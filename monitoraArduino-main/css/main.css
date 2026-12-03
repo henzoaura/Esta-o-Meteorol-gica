@@ -1,0 +1,35 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    margin: 5px;
+    padding: 5px;
+    background: linear-gradient(135deg, #080d18, #142238);
+}
+
+.text {
+    background-color: #ff0000;
+    font-size: 76px;
+    color: #ffff99;
+}
+
+table {
+    border: 2px solid #00bfff;
+    background-color: #172438;
+    width: 100%;
+    color: #ffffff;
+    border-radius: 7px;
+    -webkit-border-radius: 7px;
+}
+
+td {
+    border: 2px solid #00bfff;
+    padding: 16px;
+    border-radius: 7px;
+    -webkit-border-radius: 7px;
+}
